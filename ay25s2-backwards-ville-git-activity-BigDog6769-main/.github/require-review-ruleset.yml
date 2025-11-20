@@ -1,0 +1,16 @@
+name: Backwards Ville Ruleset
+target: branch
+target_match: main # the branch to protect
+enforce_admins: true # admins must follow the rules
+
+# Require pull request before merging
+pull_request:
+  required: true
+  required_approving_review_count: 1 # minimum 1 approval
+  dismiss_stale_reviews: true
+  require_code_owner_review: true # only if you have CODEOWNERS set
+
+# Restrictions (optional)
+restrictions:
+  users: []
+  teams: []
